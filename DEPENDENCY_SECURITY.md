@@ -1,6 +1,12 @@
 # Dependency security update
 
-## Current follow-up: 2026-11-03
+## Follow-up to main at 92d6fa2
+
+The refreshed lockfiles exclude the affected versions for 83 of 85 open Dependabot alerts. The mobile app now requires Node 22.13 or newer for tar 8 and CommonJS loading of ESM dependencies. The Expo CLI and react-native-svg overrides select patched tar and CSS parser dependencies. The parse5 override covers jsdom and its type definitions.
+
+Two alerts remain open. [Pillow #420](https://github.com/ztrangercode/ai-tutorial/security/dependabot/420) has no published fix at review time. [ActiveSupport #340](https://github.com/ztrangercode/ai-tutorial/security/dependabot/340) requires 8.0.5.2 or a patched later release, while cocoapods-core 1.17.0 requires ActiveSupport below 8.
+
+## Previous follow-up: 2026-11-03
 
 Updated Pillow to 13.0.0 and refreshed certifi, filelock, nbconvert, setuptools and Tornado. The Python lock passes pip-audit for the local Windows platform with zero known vulnerabilities.
 
